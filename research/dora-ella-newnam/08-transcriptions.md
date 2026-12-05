@@ -2815,5 +2815,61 @@ The daughter’s given name **Ola** is not the town of Ola. → **C769**.
 
 → **C770**.
 
+## DOC229 — 1920 Kentucky Soundex P-142, cards re-read 5 Dec 2026
+Reel: IA `soundex1920ky120`, NARA 1920 Soundex **M1563** reel **120**. PDF page numbers below are the file’s page numbers. Provenance: **images seen**. The block inventory is `sources/soundex/pass102-1920-ky-p142-peeples-2026-12-05.txt`. These five frames were opened again after the block pass. PDF **3598** (not transcribed) is code **P144**, Popplewell, Caroline, Wayne County, age 89.
+
+### PDF 3529 — Peebles, James (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3529-peebles-james.jpg` SHA-256 `bd6f4f910085bcb25b9b4030d17ddd5d42bec7604322558d4254d1203c517074`
+
+> **P142** · **Peebles, James** — head · W · **38** · **Kentucky** · **Grant** County · vol **29** ED **76** sh **7** ln **87**
+> **Peebles, Vernie** — wife · **19** · Kentucky
+> **Lula Jane** — daughter · **2 4/12** · Kentucky
+
+→ **C777**.
+
+### PDF 3533 — Peebles, Joe T. (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3533-peebles-joe-t.jpg` SHA-256 `0507f03b66c28c2bd94842ea1606cfd4df60e52eb1dd94b53d94f92cd11e36b0`
+
+> **P142** · **Peebles, Joe T.** — head · W · **43** · **Kentucky** · **Hart** County · vol **36** ED **80** sh **4** ln **40**
+> A stroke before the ED number was also read as 50. **Not asserted.**
+> **Peebles, Martha E.** — wife · **41** · Kentucky
+> **Stella** — daughter · **18** · Kentucky
+> [son, given name not firm] — son · **14** · Kentucky
+> **Pauline** — daughter · **12** · Kentucky
+> **Gwendoline** — daughter · **10** · Kentucky
+
+→ **C778**.
+
+### PDF 3542 — Peebles, John T. (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3542-peebles-john-t.jpg` SHA-256 `d5ab208333b2aaed161d8fec67aee02abe38cd035665b64c257f8bbfc83da640`
+
+> **P142** · **Peebles, John T.** — head · W · **40** · **Kentucky** · **Kenton** County · vol **56** ED **143** sh **10** ln **68**
+> **Peebles, Ollie** — wife · **38** · Kentucky
+> **Charles W.** — son · **11** · Kentucky
+> **Roberta** — daughter · **6** · Kentucky
+
+→ **C779**.
+
+### PDF 3569 — Peeples, Rosa (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3569-peeples-rosa.jpg` SHA-256 `c9f0a00fc2d5925299c7f2d85796407520e6fa2c54930c6d0bf2328bca719ab2`
+
+> **P142** · **Peeples, Rosa** — head · W · **48** · **Kentucky** · **Graves** County · vol **31** ED **100** sh **1** ln **43**
+> **Peeples, Eudora** — mother · **74** · **Tennessee**
+> **Nora** — sister · **43** · Kentucky
+> **Grant, Charlie** — uncle · **64** · Tennessee
+> **Lizzie** — aunt · **68** · Tennessee
+
+→ **C780**.
+
+### PDF 3575 — Peoples, Tom (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3575-peoples-tom.jpg` SHA-256 `692f867261d6b3bfad8a6df49ce0cdf78826c6ffc4a4f9ff3541dc836436ac0c`
+
+> **P142** · **Peoples, Tom** — head · Mu · **41** · **Tennessee** · **McCracken** / Paducah / Tennessee street **814** · vol **64** ED **135** sh **3** ln **2**
+> **Peoples, Osa** — wife · **32** · Kentucky
+> **Beasley, Earnestine** — child · **9** · Kentucky
+> **Sanford, Lurie** — SiL · **19** · Kentucky
+
+→ **C781**.
+
 ## DOC009 — 1910 TN Soundex N-550 McCoy window (nil)
 Handwritten family/individual cards n2461–n2469. Sequence after Mary C (n2460): Mary D 49 Jefferson (son Layton 11); Mary M 70 Hamilton; Mek. G 50 Cheatham (Florence 19, John 17, General 16, Frances 13, William 10, Doria 6, Luther 1½); Melvin 3½ Giles (gs of Deacon George W); Melvin 54 Giles (SIL of same); Minerva 80 Robertson (gds Lona Neely, Nellie Erwin); Minnie 21 Roane (with Sam P. Sparks); Mitchell 27 Hardin (Ollie P 25, Gladys 4, Burl W 3, Royal E 1 9/12). **No McCoy.** SHA-256 n2463 `23610f8aa4c159b1b554ed1786d11f57d2f56f8a2e8994f7289ae7bd02dfca53`; n2469 `340489566090880388fa6b81ca5751c5944dcaf56a7b44f70fe560788f308586`.
