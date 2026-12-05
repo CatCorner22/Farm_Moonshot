@@ -2763,5 +2763,57 @@ IN leftover-M head; no girl ~0–2. → **C763**.
 
 Name unread. → **C762**.
 
+## DOC228 — 1920 Arkansas Soundex P-142, cards re-read 5 Dec 2026
+Reel: IA `soundex1920ar087`, NARA 1920 Soundex reel **87**. PDF page numbers below are the file’s page numbers, not the Soundex clerk’s printed page. Provenance: **images seen**. The block inventory is `sources/soundex/pass101-1920-ar-p142-peeples-2026-12-05.txt`. These five frames were opened again after the block pass.
+
+### PDF 5046 — Peoples, Dora W. (rejected)
+- Image: `sources/soundex/ar1920-p142-pdf5046-peoples-dora-w.jpg` SHA-256 `e7b9da2abe28e58c56fbb09879585bab07f8a8ddf5f24cbef107bd42fd802929`
+
+> **P142** · **Peoples, Dora W.** — head · W · **57** · **Texas** · **Logan** County · vol **37** ED **40** sh **2** ln **97**
+> **Peoples, Mary J.** — wife · **43** · Texas
+> **Kittrell** — daughter · **13** · Arkansas
+> **Lemmie F.** — son · **8** · Arkansas
+
+Male head. → **C766**.
+
+### PDF 5095 — Peoples, J. L., wife Helen (rejected)
+- Image: `sources/soundex/ar1920-p142-pdf5095-peoples-jl-helen.jpg` SHA-256 `fc97f6f9dbb61b71815e2c81d9f3d3e242d8840c02c9e9de35d23728cc83ffff`
+
+> **P142** · **Peoples, J. L.** — head · W · **42** · **Arkansas** · street **Front** · county word **not firm** on this frame
+> **Peoples, Helen** — wife · **50** · **Mississippi**
+
+→ **C767**.
+
+### PDF 5112 — Peoples, Joe H. (rejected)
+- Image: `sources/soundex/ar1920-p142-pdf5112-peoples-joe-h.jpg` SHA-256 `bdb3a2873d05d55b6484e4f25da67b831c8384688589f933c96004248ccfd992`
+
+> **P142** · **Peoples, Joe H.** — head · Mu · **42** · **Georgia** · **Pulaski** / Little Rock / Parker **407** · vol **54** ED **140** sh **6** ln **26**
+> **Peoples, Susie** — wife · **27** · South Carolina
+> **Sermon, Clyde** — Ad.S. · **8** · Arkansas
+
+→ **C768**.
+
+### PDF 5117 — Peoples, John H. (rejected)
+- Image: `sources/soundex/ar1920-p142-pdf5117-peoples-john-h.jpg` SHA-256 `9f15e083242da55a2c44a10ff572df11c20ad4bc138cee1b477a89d6b6ad8968`
+
+> **P142** · **Peoples, John H.** — head · W · **35** · **Arkansas** · **Sebastian** / Fort Smith / Ayers Place **715** · vol **59** ED **158** sh **4** ln **36**
+> **Peoples, Collie** — wife · **33** · Arkansas
+> **Norton, Elmer** — son-in-law · **9** · Arkansas
+> **Peoples, Ola** — daughter · **7** · Arkansas
+> **Peoples, Viola** — daughter · **7** · Arkansas
+> **Connie** — son · **4** · Arkansas
+
+The daughter’s given name **Ola** is not the town of Ola. → **C769**.
+
+### PDF 5083 — Peoples, H. B. (rejected; county not asserted)
+- Image: `sources/soundex/ar1920-p142-pdf5083-peoples-hb.jpg` SHA-256 `0276ea8ccab0a860d0ffd1be250c3ddd252d873a3a39a27cc32806ad0608eac6`
+
+> **P142** · **Peoples, H. B.** — head · B · **43** · **Mississippi** · vol **48** ED **191** sh **17** ln **3**
+> County line: one view of this frame read **Yell**, another **Pulaski**. **Not asserted.**
+> **Peoples, Rena** — wife · **36** · Mississippi
+> **Hays** — son · **17** · Mississippi
+
+→ **C770**.
+
 ## DOC009 — 1910 TN Soundex N-550 McCoy window (nil)
 Handwritten family/individual cards n2461–n2469. Sequence after Mary C (n2460): Mary D 49 Jefferson (son Layton 11); Mary M 70 Hamilton; Mek. G 50 Cheatham (Florence 19, John 17, General 16, Frances 13, William 10, Doria 6, Luther 1½); Melvin 3½ Giles (gs of Deacon George W); Melvin 54 Giles (SIL of same); Minerva 80 Robertson (gds Lona Neely, Nellie Erwin); Minnie 21 Roane (with Sam P. Sparks); Mitchell 27 Hardin (Ollie P 25, Gladys 4, Burl W 3, Royal E 1 9/12). **No McCoy.** SHA-256 n2463 `23610f8aa4c159b1b554ed1786d11f57d2f56f8a2e8994f7289ae7bd02dfca53`; n2469 `340489566090880388fa6b81ca5751c5944dcaf56a7b44f70fe560788f308586`.

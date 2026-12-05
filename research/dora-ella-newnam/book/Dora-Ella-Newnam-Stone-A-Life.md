@@ -27,7 +27,7 @@ This book is a biography, not a pedigree abstract. It answers one question: what
 
 Sixteen Cursor chats produced the evidence. The original mobile session opened the case and read the Arkansas death certificate the family still holds. Later sessions recovered the 1880 childhood schedule that free transcripts had missed, walked statewide Soundex reels for 1910 and 1920, tested a Peebles third-marriage hypothesis and set it aside, and photographed sixty-one frames of National Archives microfilm. This volume folds those chats into one narrative. The case dossier remains the working file; this book is the public reading of it.
 
-Two marriages are documented. A later Peebles husband is not. The year 1868 on the death certificate is wrong. Where she spent April 1910 and January 1920 is still unknown. Those limits are part of the story.
+The 1885 marriage is documented from a transcription, and the death certificate names a husband T. A. Stone. A 15 January 1917 Peeples license and a 16 March 1922 F. A. Stone license are cited in another project’s notes and have not been seen in this file. The readable 1920 Arkansas P-142 Soundex cards do not show her as that man’s wife. The year 1868 on the death certificate is wrong. Where she spent April 1910 and January 1920 is still unknown. Those limits are part of the story. [C765] [C771] [C772]
 
 Claim tags such as C003 and source tags such as S010 point back to the evidence catalog. They are not decoration.
 
@@ -133,7 +133,7 @@ She was not Mrs. Stone in Kentucky that April. The S-350 Dora cards are a thirty
 
 She was not Mrs. Peebles. Kentucky’s 1910 P-142 block has no Dora of thirty-nine as a head and no wife named Dora on any household card. The only D-window near-hit is Edora Peoples, sixty-five, a Tennessee-born sister-in-law in Graves County. Arkansas’s P-142 D-window is Clyde through Ed, then a nineteen-year-old Dora Sykes, stepdaughter of Ed Peebles in Mississippi County, and a sixteen-year-old Dora Bell, sister-in-law of Julius Peoples in Jefferson County. Yell County had an E. Edd Peoples household, aged twenty-seven with wife Catharine twenty-one. None of those women is Dora. Lee County marriage books 5–19 (1896–1926) have no Peebles surname at all and no Dora Newnam remarriage. Perry County books F and G (1916–1930) have Peoples, not Peebles, and no Dora × Stone license. [C081–C085] [C087]
 
-A third marriage to a Peebles before Stone is not supported. Two documented marriages stand. Where she was in 1910 — some other married name, a wife listed only on a husband’s card, another state, or a missed schedule — remains the hole.
+Those 1910 cards still do not show her. On 5 December 2026 the readable 1920 Arkansas P-142 cards were read as well: no J. H. Peeples of Ola with a wife Dora. [C765] An authored note points at Yell Marriage Book K, page 333, a license dated 9 January 1917, and at a 16 March 1922 license to F. A. Stone. Neither book image has been opened here. [C771] [C772] A third marriage is not a fact in this file, and “only two marriages” is not a closed negative while those pages are unread. Where she was in 1910 — some other married name, a wife listed only on a husband’s card, another state, or a missed schedule — remains the hole.
 
 McCoy married Letha Viola Sullivan at Ola, Yell County, Arkansas, on 18 February 1917. [S024] By then at least one of Dora’s children had left Kentucky. Whether she travelled with him, followed him, or came later is not in the records yet read.
 
