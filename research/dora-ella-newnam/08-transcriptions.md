@@ -2763,5 +2763,113 @@ IN leftover-M head; no girl ~0–2. → **C763**.
 
 Name unread. → **C762**.
 
+## DOC228 — 1920 Arkansas Soundex P-142, cards re-read 5 Dec 2026
+Reel: IA `soundex1920ar087`, NARA 1920 Soundex reel **87**. PDF page numbers below are the file’s page numbers, not the Soundex clerk’s printed page. Provenance: **images seen**. The block inventory is `sources/soundex/pass101-1920-ar-p142-peeples-2026-12-05.txt`. These five frames were opened again after the block pass.
+
+### PDF 5046 — Peoples, Dora W. (rejected)
+- Image: `sources/soundex/ar1920-p142-pdf5046-peoples-dora-w.jpg` SHA-256 `e7b9da2abe28e58c56fbb09879585bab07f8a8ddf5f24cbef107bd42fd802929`
+
+> **P142** · **Peoples, Dora W.** — head · W · **57** · **Texas** · **Logan** County · vol **37** ED **40** sh **2** ln **97**
+> **Peoples, Mary J.** — wife · **43** · Texas
+> **Kittrell** — daughter · **13** · Arkansas
+> **Lemmie F.** — son · **8** · Arkansas
+
+Male head. → **C766**.
+
+### PDF 5095 — Peoples, J. L., wife Helen (rejected)
+- Image: `sources/soundex/ar1920-p142-pdf5095-peoples-jl-helen.jpg` SHA-256 `fc97f6f9dbb61b71815e2c81d9f3d3e242d8840c02c9e9de35d23728cc83ffff`
+
+> **P142** · **Peoples, J. L.** — head · W · **42** · **Arkansas** · street **Front** · county word **not firm** on this frame
+> **Peoples, Helen** — wife · **50** · **Mississippi**
+
+→ **C767**.
+
+### PDF 5112 — Peoples, Joe H. (rejected)
+- Image: `sources/soundex/ar1920-p142-pdf5112-peoples-joe-h.jpg` SHA-256 `bdb3a2873d05d55b6484e4f25da67b831c8384688589f933c96004248ccfd992`
+
+> **P142** · **Peoples, Joe H.** — head · Mu · **42** · **Georgia** · **Pulaski** / Little Rock / Parker **407** · vol **54** ED **140** sh **6** ln **26**
+> **Peoples, Susie** — wife · **27** · South Carolina
+> **Sermon, Clyde** — Ad.S. · **8** · Arkansas
+
+→ **C768**.
+
+### PDF 5117 — Peoples, John H. (rejected)
+- Image: `sources/soundex/ar1920-p142-pdf5117-peoples-john-h.jpg` SHA-256 `9f15e083242da55a2c44a10ff572df11c20ad4bc138cee1b477a89d6b6ad8968`
+
+> **P142** · **Peoples, John H.** — head · W · **35** · **Arkansas** · **Sebastian** / Fort Smith / Ayers Place **715** · vol **59** ED **158** sh **4** ln **36**
+> **Peoples, Collie** — wife · **33** · Arkansas
+> **Norton, Elmer** — son-in-law · **9** · Arkansas
+> **Peoples, Ola** — daughter · **7** · Arkansas
+> **Peoples, Viola** — daughter · **7** · Arkansas
+> **Connie** — son · **4** · Arkansas
+
+The daughter’s given name **Ola** is not the town of Ola. → **C769**.
+
+### PDF 5083 — Peoples, H. B. (rejected; county not asserted)
+- Image: `sources/soundex/ar1920-p142-pdf5083-peoples-hb.jpg` SHA-256 `0276ea8ccab0a860d0ffd1be250c3ddd252d873a3a39a27cc32806ad0608eac6`
+
+> **P142** · **Peoples, H. B.** — head · B · **43** · **Mississippi** · vol **48** ED **191** sh **17** ln **3**
+> County line: one view of this frame read **Yell**, another **Pulaski**. **Not asserted.**
+> **Peoples, Rena** — wife · **36** · Mississippi
+> **Hays** — son · **17** · Mississippi
+
+→ **C770**.
+
+## DOC229 — 1920 Kentucky Soundex P-142, cards re-read 5 Dec 2026
+Reel: IA `soundex1920ky120`, NARA 1920 Soundex **M1563** reel **120**. PDF page numbers below are the file’s page numbers. Provenance: **images seen**. The block inventory is `sources/soundex/pass102-1920-ky-p142-peeples-2026-12-05.txt`. These five frames were opened again after the block pass. PDF **3598** (not transcribed) is code **P144**, Popplewell, Caroline, Wayne County, age 89.
+
+### PDF 3529 — Peebles, James (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3529-peebles-james.jpg` SHA-256 `bd6f4f910085bcb25b9b4030d17ddd5d42bec7604322558d4254d1203c517074`
+
+> **P142** · **Peebles, James** — head · W · **38** · **Kentucky** · **Grant** County · vol **29** ED **76** sh **7** ln **87**
+> **Peebles, Vernie** — wife · **19** · Kentucky
+> **Lula Jane** — daughter · **2 4/12** · Kentucky
+
+→ **C777**.
+
+### PDF 3533 — Peebles, Joe T. (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3533-peebles-joe-t.jpg` SHA-256 `0507f03b66c28c2bd94842ea1606cfd4df60e52eb1dd94b53d94f92cd11e36b0`
+
+> **P142** · **Peebles, Joe T.** — head · W · **43** · **Kentucky** · **Hart** County · vol **36** ED **80** sh **4** ln **40**
+> A stroke before the ED number was also read as 50. **Not asserted.**
+> **Peebles, Martha E.** — wife · **41** · Kentucky
+> **Stella** — daughter · **18** · Kentucky
+> [son, given name not firm] — son · **14** · Kentucky
+> **Pauline** — daughter · **12** · Kentucky
+> **Gwendoline** — daughter · **10** · Kentucky
+
+→ **C778**.
+
+### PDF 3542 — Peebles, John T. (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3542-peebles-john-t.jpg` SHA-256 `d5ab208333b2aaed161d8fec67aee02abe38cd035665b64c257f8bbfc83da640`
+
+> **P142** · **Peebles, John T.** — head · W · **40** · **Kentucky** · **Kenton** County · vol **56** ED **143** sh **10** ln **68**
+> **Peebles, Ollie** — wife · **38** · Kentucky
+> **Charles W.** — son · **11** · Kentucky
+> **Roberta** — daughter · **6** · Kentucky
+
+→ **C779**.
+
+### PDF 3569 — Peeples, Rosa (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3569-peeples-rosa.jpg` SHA-256 `c9f0a00fc2d5925299c7f2d85796407520e6fa2c54930c6d0bf2328bca719ab2`
+
+> **P142** · **Peeples, Rosa** — head · W · **48** · **Kentucky** · **Graves** County · vol **31** ED **100** sh **1** ln **43**
+> **Peeples, Eudora** — mother · **74** · **Tennessee**
+> **Nora** — sister · **43** · Kentucky
+> **Grant, Charlie** — uncle · **64** · Tennessee
+> **Lizzie** — aunt · **68** · Tennessee
+
+→ **C780**.
+
+### PDF 3575 — Peoples, Tom (rejected)
+- Image: `sources/soundex/ky1920-p142-pdf3575-peoples-tom.jpg` SHA-256 `692f867261d6b3bfad8a6df49ce0cdf78826c6ffc4a4f9ff3541dc836436ac0c`
+
+> **P142** · **Peoples, Tom** — head · Mu · **41** · **Tennessee** · **McCracken** / Paducah / Tennessee street **814** · vol **64** ED **135** sh **3** ln **2**
+> **Peoples, Osa** — wife · **32** · Kentucky
+> **Beasley, Earnestine** — child · **9** · Kentucky
+> **Sanford, Lurie** — SiL · **19** · Kentucky
+
+→ **C781**.
+
 ## DOC009 — 1910 TN Soundex N-550 McCoy window (nil)
 Handwritten family/individual cards n2461–n2469. Sequence after Mary C (n2460): Mary D 49 Jefferson (son Layton 11); Mary M 70 Hamilton; Mek. G 50 Cheatham (Florence 19, John 17, General 16, Frances 13, William 10, Doria 6, Luther 1½); Melvin 3½ Giles (gs of Deacon George W); Melvin 54 Giles (SIL of same); Minerva 80 Robertson (gds Lona Neely, Nellie Erwin); Minnie 21 Roane (with Sam P. Sparks); Mitchell 27 Hardin (Ollie P 25, Gladys 4, Burl W 3, Royal E 1 9/12). **No McCoy.** SHA-256 n2463 `23610f8aa4c159b1b554ed1786d11f57d2f56f8a2e8994f7289ae7bd02dfca53`; n2469 `340489566090880388fa6b81ca5751c5944dcaf56a7b44f70fe560788f308586`.

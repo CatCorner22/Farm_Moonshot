@@ -1,0 +1,51 @@
+Pass 102 — 5 Dec 2026 (America/New_York)
+1920 Kentucky Soundex P-142, third-marriage test (J. H. Peeples × Dora)
+
+Repository: Internet Archive item soundex1920ky120
+PDF: https://archive.org/download/soundex1920ky120/soundex1920ky120.pdf
+Bytes: 96,336,094. Pages: 5,520. OCR text layer empty.
+Container volume string: Kentucky M1563 Reel 120. O-520 T.C. – P-200 Jams C.
+NARA series on the volume line: M1563.
+
+How the window was found (parent, full frames):
+- PDF 1800: O-650 O'Hearn
+- PDF 2500: P100 Pope
+- PDF 3000: P100 Poff
+- PDF 3480: P140 Peoples, Willie
+- PDF 3520: P142 Peoples, Mollie
+- PDF 3560: P142 Peoples, Nannie
+- PDF 3598: P144 Popplewell, Caroline (code has left P-142)
+- PDF 3680/3700: P146 (Peavler band)
+
+Contact sheets (six cards, yellow page labels) of PDF pages 3490–3709 were read.
+P-142 household cards used for the nil: PDF 3491–3597.
+Blank frames inside that span: PDF 3490 and PDF 3592.
+PDF 3598 is already P144. Later sheets (3603–3709) are P144 Popplewell then P146 Peavler, not the Peeples code.
+
+Readers:
+- sheets 00–12 (pp. 3490–3567): bc-b5615226-2187-5932-891e-cdaa6bbcdaec
+- sheets 13–24 (pp. 3568–3639): bc-55c27ff7-2c63-54e3-8796-b27d5cf505f7
+- sheets 25–36 (pp. 3640–3709): bc-8f13bcaf-11b7-5cf7-92a9-5b59163d43ea
+
+Parent re-read full frames (not the contact-sheet draft):
+- 3529 Peebles, James, 38, Grant Co., wife Vernie 19 — rejected
+- 3533 Peebles, Joe T., 43, Hart Co., wife Martha E. 41 — rejected
+- 3542 Peebles, John T., 40, Kenton Co., wife Ollie 38 — rejected
+- 3569 Peeples, Rosa, 48, Graves Co., mother Eudora 74 b. Tennessee — rejected
+- 3575 Peoples, Tom, 41, McCracken, wife Osa 32 — rejected
+
+Nil: no J. H. / John H. Peeples, Peoples, or Peebles with a wife Dora born Kentucky, about 45–52.
+This does not disprove an unread 1917 license.
+
+Other reels identified the same day and NOT downloaded:
+- Missouri M1571 reel 181, soundex1920mo181, P-140 Agnes – P-230 Everett P.
+- Oklahoma M1582 reel 105, soundex1920ok105, P-120 A. – P-300 Issac
+- Texas M1589 reel 248, soundex1920tx248, P-120 F. – P-200 Marion
+- Tennessee M1588 reel 109, soundex1920tn109, O-500 J.A. – P-160 Zachery T.
+
+Free copies of the Yell license page, same day, not the image:
+- Internet Archive texts search "yell AND arkansas AND (marriage OR marriages)": 0
+- FamilySearch ark 61903/1:1:NMYR-YXX and image ark 61903/3:1:S3HY-DTWQ-TP9: HTTP 403 (Incapsula), not a nil
+- Web search of the license strings: no free transcription
+- Drive dora-biography.pdf (49 pages): no embedded photograph of the book page
+- Drive state.md (file 1AQfjtD60Jn3scGVsoI5B5FKIHXJQo8e2) and family-update-v2 (file 1ZbKs4zfkO3Sl0T3VUG5u4UZ04kpICRHj) disagree with biography v2.21 on the book letter and the bride's age. See C776. Images still not seen.
