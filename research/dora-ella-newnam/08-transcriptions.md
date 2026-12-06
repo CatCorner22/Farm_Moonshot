@@ -2871,5 +2871,137 @@ Reel: IA `soundex1920ky120`, NARA 1920 Soundex **M1563** reel **120**. PDF page 
 
 → **C781**.
 
+## DOC230 — 1920 Missouri, Oklahoma, Texas, and Tennessee Soundex P-142, cards re-read 6 Dec 2026
+
+Provenance: **images seen**. The block inventory is `sources/soundex/pass103-1920-mo-ok-tx-tn-p142-peeples-2026-12-06.txt`. These frames were opened again after the block pass. PDF page numbers are the file’s page index, the same numbering as DOC228 and DOC229.
+
+### Missouri PDF 148 — Peebles, Fred B. (rejected)
+- Image: `sources/soundex/mo1920-p142-pdf148-peebles-fred-cora.jpg` SHA-256 `d4973936dc031972cd2a9d5d01a760f206625980c9ddf54aa3dbdcd70f670bda`
+
+> **P142** · **Peebles, Fred B.** — head · W · **47** · **Illinois** · **Schuyler** · Golden City · vol **28** ED **148** sh **6** ln **90**
+> **Peebles, Cora A.** — wife · **47** · Missouri
+> A contact-sheet pass read the wife as Dora A. The full frame reads **Cora A.**
+> **Edna M.** — daughter · **17** · Missouri
+> **Herbert H.** — son · **11** · Missouri
+> **Christine M.** — daughter · **9** · Missouri
+> **Edward J.** — son · **6** · Missouri
+
+→ **C786**.
+
+### Missouri PDF 124 — Peoples, Dora, inmate (rejected)
+- Image: `sources/soundex/mo1920-p142-pdf124-peoples-dora-inmate.jpg` SHA-256 `ca5023e134475f4ddb78a295ad689d6bed69f4aaee78f9656b02387fc255a7eb`
+
+> **P142** · **Peoples, Dora** — individual · C · **46** · **Alabama** · **St. Louis** · Arsenal **5400** · vol **17** ED **474** sh **13** ln **37**
+> Enumerated with the City Sanitarium · relationship **Inmate**
+
+→ **C787**.
+
+### Missouri PDF 188 — Peoples, John H. (rejected)
+- Image: `sources/soundex/mo1920-p142-pdf188-peoples-john-h-cora.jpg` SHA-256 `af1078194f5a7afa00a648bac0bc5e1d12466acf105e9fadfa442e465ffd80fd`
+
+> **P142** · **Peoples, John H.** — head · W · **47** · **Missouri** · **Pettis** · Smithton · vol **77** ED **156** sh **8** ln **26**
+> **Peoples, Cora** — wife · **42** · Missouri
+> **Effie** — daughter · **22** · Missouri
+> **Elva** — daughter · **20** · Missouri
+> **Arthur** — son · **17** · Missouri
+> **Chloe** — daughter · **16** · Missouri
+
+→ **C788**.
+
+### Tennessee PDF 2357 — Peoples, Henry D. (rejected)
+- Image: `sources/soundex/tn1920-p142-pdf2357-peoples-henry-nora.jpg` SHA-256 `60e94005a05eb626b3021859b14861f7dbf54f08363f6e06580255651c54469c`
+- The same frame also holds Housel Sa. Peoples, 34, wife Mary. That card is not the pair.
+
+> **P142** · **Peoples, Henry D.** — head · W · **51** · **Tennessee** · **Shelby** · Memphis · Chelsea **792** · vol **75** ED **208** sh **6** ln **91**
+> **Peoples, Nora B.** — wife · **42** · Tennessee
+> A sheet pass allowed Dora B. The full frame reads **Nora B.**
+> **Walter** — son · **15** · Tennessee
+> **Fred** — son · **18** · Tennessee
+> **Allie** — daughter · **22** · Tennessee
+> **Louise** — daughter · **19** · Kentucky
+
+→ **C789**.
+
+### Tennessee PDF 2370 — Peoples, Joe (rejected)
+- Image: `sources/soundex/tn1920-p142-pdf2370-peoples-joe-dora.jpg` SHA-256 `5f71e4a02c5d4616f1e5f2f3fda4e9f0f2a37c3214c3f301f08e9c7b92088ab7`
+- The upper card on the same frame is Joe Peoples, 47, Memphis, wife Pearl. Not this household.
+
+> **P142** · **Peoples, Joe** — head · B · **39** · **Tennessee** · **Dickson** · vol **20** ED **5** sh **2** ln **42**
+> **Peoples, Dora** — wife · **39** · Tennessee
+> **Joseph** — son · **9** · Tennessee
+> **Elnora** — daughter · **1** · Tennessee
+> **William** — son · **4** · Tennessee
+
+→ **C790**.
+
+### Tennessee PDF 2436 — Peoples, Willie G. (rejected)
+- Image: `sources/soundex/tn1920-p142-pdf2436-peoples-willie-doral.jpg` SHA-256 `0f66aa6b98c0c68610d572b218b69062d72f6190302a321394bba121160f7b5f`
+- The upper card is Willie Peoples, 23, Henry County, wife Bertha. Not this household.
+
+> **P142** · **Peoples, Willie G.** — head · W · **46** · **Tennessee** · **Benton** · vol **2** ED **1** sh **2** ln **7**
+> **Peoples, Dora L.** — wife · **30** · **Kentucky**
+> A sheet pass read the age as 34. The full frame reads **30**.
+> **John J.** — son · **18** · Tennessee
+> **Emerson** — son · **15** · Tennessee
+> **William** — son · **4** · Tennessee
+
+→ **C791**.
+
+### Texas PDF 496–497 — Peoples, James H. (rejected)
+- Images: `sources/soundex/tx1920-p142-pdf496-peoples-james-h.jpg` SHA-256 `0d02f083a151e2efec144596638efa6f88ac453cd86975de7a69260ae45956fe`; `sources/soundex/tx1920-p142-pdf497-peoples-james-h-cont.jpg` SHA-256 `5fae478f2e5ac4ba55558ddd5903dfa3ef592b7961f2c2314be2270cc412191a`
+- The head line is at the bottom of PDF 496. The member lines are at the top of PDF 497.
+
+> **P142** · **Peoples, James H.** — head · W · **43** · **Tennessee** · **Wichita** · vol **175** ED **130** sh **9** ln **75**
+> **Peoples, Johnny** — wife · **43** · **Mississippi**
+> The given name was also read Johnnie.
+> [daughter, given name not firm] — daughter · **9** · Mississippi
+> **Brooks, Joe** — N.R. · **23** · Oklahoma
+> **Steward, Mack** — N.R. · **24** · Alabama
+
+→ **C792**.
+
+### Texas PDF 435 — Peebles, Dora, and a different Dora (rejected)
+- Image: `sources/soundex/tx1920-p142-pdf435-peebles-dora-elpaso.jpg` SHA-256 `a10e41bcb164386381d0e12de33b26558d11efb2bb568caa3aef9a942cffc234`
+
+> **P142** · **Peebles, Dora** — individual · W · **33** · **Iowa** · **El Paso** · Prospect Ave. **610** · vol **56** ED **56** sh **11** ln **85**
+> Enumerated with Ward, Bertha · relationship **Lodger**
+> Same frame, a different card, code written **P142**: **Petelagon, Dora** — individual · W · **42** · **Mexico** · Johnson County · laborer, county poor farm. The surname is not Peeples.
+
+→ **C793** and **C795**.
+
+### Texas PDF 436 — Peoples, Dora, daughter (rejected)
+- Image: `sources/soundex/tx1920-p142-pdf436-peoples-dora-dallas.jpg` SHA-256 `18f0812a3cf61e0fc2491119b42e4cab642eed1b56b226f682bc69d2118e4592`
+
+> **P142** · **Peoples, Dora** — individual · B · **23** · **Texas** · **Dallas** · Commerce **2643** · vol **40** ED **21** sh **24** ln **75**
+> Enumerated with Johnson, Lina · relationship **Daughter**
+> The head card above her on the same frame reads **Ilene**, not Dora. A sheet pass had called that head Dora. Wife on that card is Hannah, 22, Alabama.
+
+→ **C794**.
+
+### Oklahoma PDF 216 — Peoples, John H. (rejected)
+- Image: `sources/soundex/ok1920-p142-pdf216-peoples-john-h-nettie.jpg` SHA-256 `87fb59a663dfde368ce7e9e6013a70d1a687f1b03d5765489cdf56a2e70f1e09`
+
+> **P142** · **Peoples, John H.** — head · W · **40** · **Texas** · **Greer** · vol **29** ED **77** sh **4** ln **31**
+> **Peoples, Nettie J.** — wife · **42** · Texas
+> A sheet pass also read the given name as Hettie, and read a continuation initial as K. The head card reads **John H.** and **Nettie**.
+> **John C.** — son · **14** · Texas
+> **Arlyne** — daughter · **21** · Texas
+> **May** — daughter · **9** · Oklahoma
+> **Fay** — daughter · **9** · Oklahoma
+> **Corine** — daughter · **6** · Oklahoma (continuation card)
+> The lower card on this frame repeats the same household. PDF 217’s John W. Peoples, 58, Washita, wife Tina M. 29 Tennessee, is a different man.
+
+→ **C796**.
+
+### Oklahoma PDF 209 — Peoples, Jacob S. (rejected)
+- Image: `sources/soundex/ok1920-p142-pdf209-peoples-jacob-nannie.jpg` SHA-256 `ef474e66d6f4ff29a734dcf09eafc1e94ccfe6b781f7edfba94f52fe83266fc5`
+
+> **P142** · **Peoples, Jacob S.** — head · W · **42** · **Kentucky** · **Oklahoma** County · Oklahoma City · N. 8th **409** Rear · vol **48** ED **146** sh **4** ln **85**
+> **Peoples, Nannie** — wife · **42** · Kentucky
+> **Charles D.** — son · **14** · Kentucky
+> **Lewis, Albert** — relationship C · **45** · Kentucky
+
+→ **C797**.
+
 ## DOC009 — 1910 TN Soundex N-550 McCoy window (nil)
 Handwritten family/individual cards n2461–n2469. Sequence after Mary C (n2460): Mary D 49 Jefferson (son Layton 11); Mary M 70 Hamilton; Mek. G 50 Cheatham (Florence 19, John 17, General 16, Frances 13, William 10, Doria 6, Luther 1½); Melvin 3½ Giles (gs of Deacon George W); Melvin 54 Giles (SIL of same); Minerva 80 Robertson (gds Lona Neely, Nellie Erwin); Minnie 21 Roane (with Sam P. Sparks); Mitchell 27 Hardin (Ollie P 25, Gladys 4, Burl W 3, Royal E 1 9/12). **No McCoy.** SHA-256 n2463 `23610f8aa4c159b1b554ed1786d11f57d2f56f8a2e8994f7289ae7bd02dfca53`; n2469 `340489566090880388fa6b81ca5751c5944dcaf56a7b44f70fe560788f308586`.
