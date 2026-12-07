@@ -93,6 +93,8 @@ Exact strings logged **L343** (this branch) and remapped **L379–L395** (`main`
 
 **Letha Sullivan** (C244 child-on-parent-card hunt) — canonical Letha; family Letta / Lethia / Lettie / Litha / Viola / Lottie / Leta; phonetic Lethy / Ellathy/-thy; repository quirk = child on Edward/Ed/E.J., Francis/Frank/Franklin, George, Michael/Mike, Patrick/Pat cards (not her own L-tab). Visual walks **L530** AR + **L535–L539** TN (`sources/soundex/b007-pass93-tn-edward-patrick-read.md`) + **L540–L544** KY. Diplomatic: `sources/soundex/b007-pass93-1900-ar-s415-edward-patrick-2026-10-31.md`; `…-tn-edward-patrick-read.md`; `…-ky-s415-efgmp-2026-10-31.md` / `/tmp/p93/ky-read.md`.
 
+Pass **107** (7 Dec 2026) used the same strings on Indiana leftover J n**1206–1222**, Indiana Julia–Kate n**1366–1389**, and Missouri Tim/Timothy n**0127–0159**. Nil for a girl ~0–2 under those strings (**C821**, **C825**). **Bertha M** is not in the string set and is rejected (**C822**).
+
 ## Agent SDK / GitHub channel
 
 Inspected 30 Oct 2026 (**L386**): this repository has **no** `package.json`, **no** `@grok/agent-sdk`, **no** `bot/` directory. GitHub channel `bot/channels/github.ts` is **n/a** and was **not** authored. Project subagent: `.cursor/agents/dora-genealogy-detective.md`.

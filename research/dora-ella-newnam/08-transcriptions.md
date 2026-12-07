@@ -3236,5 +3236,49 @@ Provenance: **image seen**, 7 Dec 2026 (America/New_York). NARA T625 roll **416*
 
 → **C820**. Closes **B058**. The Soundex card’s line **2** (**C809**) is not this line **7**.
 
+## DOC234 — 1900 Indiana Soundex S-415, Jesse, Bartholomew, n1214
+
+Provenance: **image seen**, 7 Dec 2026 (America/New_York). IA `soundex1900in208` page **n1214**. Plate: `sources/soundex/in1900-s415-n1214-jesse-bertha-m-2.jpg` SHA-256 `d30caad62e4272a067dd3a4796d2eccb279cfebe3d170f70d2c7077b96150695`.
+
+> **S415** · **Sullivan, Jesse** — head · W · Aug **1862** · **37** · **Indiana** · Bartholomew / Jackson Twp · vol **4** ED **15** sh **5** ln **83**
+> **Amelia A** — wife · Apr **1869** · **31** · Indiana
+> **James B.** — son · June **1885** · **14** · Indiana
+> **Samuel J.** — son · Oct **1886** · **13** · Indiana
+> **Bertha M.** — daughter · Sept **1897** · **2** · Indiana
+
+→ **C822**. Not C244.
+
+## DOC235 — 1900 Indiana Soundex S-415, Jessen, n1219
+
+Provenance: **image seen**, 7 Dec 2026. IA `soundex1900in208` page **n1219**. Plate: `sources/soundex/in1900-s415-n1219-jessen-nora-c-6.jpg` SHA-256 `5a51b32f52f2bc48f8b5cdfe20572b49893f9e05ee590ec92d3e232f2f2153cf`.
+
+> **S415** · **Sullivan, Jessen** — head · Mar **1866** · **34** · **Indiana**
+> **Della** — wife · Dec **1870** · **29**
+> **Nora C.** — daughter · Dec **1893** · **6**
+> **William B.** — son · Sept **1896** · **3**
+> **Charles E.** — son · Feb **1898** · **2**
+
+→ **C823**. The child aged 2 is a son. Not C244.
+
+## DOC236 — 1900 Indiana Soundex S-415, Julia A, n1378
+
+Provenance: **image seen**, 7 Dec 2026. IA `soundex1900in208` page **n1378**. Plate: `sources/soundex/in1900-s415-n1378-julia-a-letetia-f-54.jpg` SHA-256 `029990e7a4e2c5445541f021a342e97eb00cdc48aa7f0f8ee2a94b2d9d35ee34`.
+
+> **S415** · **Sullivan, Julia A** — head · Sept **1820** · **79** · **Ohio**
+> **Letetia F.** — daughter · Aug **1845** · **54** · birthplace read **West Virginia**
+
+→ **C824**. Adult. Not C244.
+
+## DOC237 — 1900 Missouri Soundex S-415, Thompson N, n0127
+
+Provenance: **image seen**, 7 Dec 2026. IA `soundex1900mo249` page **n0127**, inverted to read. Plate: `sources/soundex/mo1900-s415-n0127-thompson-n-54-in.jpg` SHA-256 `a74396419021d3ff820e214638e73b08119683533eb3f18c75397daa3e9c4317`.
+
+> **S415** · **Sullivan, Thompson N.** — head · Oct **1845** · **54** · **Indiana** · Dade / Rock Prairie Twp · vol **26** ED **67** sh **13** ln **25**
+> **Mary A.** — daughter · **12** · Missouri
+> **Robert H.** — son · **10** · Missouri
+> **Charles H.** — son · **5** · Missouri
+
+→ **C826**. No girl ~0–2. Not C244.
+
 ## DOC009 — 1910 TN Soundex N-550 McCoy window (nil)
 Handwritten family/individual cards n2461–n2469. Sequence after Mary C (n2460): Mary D 49 Jefferson (son Layton 11); Mary M 70 Hamilton; Mek. G 50 Cheatham (Florence 19, John 17, General 16, Frances 13, William 10, Doria 6, Luther 1½); Melvin 3½ Giles (gs of Deacon George W); Melvin 54 Giles (SIL of same); Minerva 80 Robertson (gds Lona Neely, Nellie Erwin); Minnie 21 Roane (with Sam P. Sparks); Mitchell 27 Hardin (Ollie P 25, Gladys 4, Burl W 3, Royal E 1 9/12). **No McCoy.** SHA-256 n2463 `23610f8aa4c159b1b554ed1786d11f57d2f56f8a2e8994f7289ae7bd02dfca53`; n2469 `340489566090880388fa6b81ca5751c5944dcaf56a7b44f70fe560788f308586`.
