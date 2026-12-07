@@ -3221,5 +3221,20 @@ Provenance: **images seen**. The block inventory is `sources/soundex/pass105-192
 
 → **C819**.
 
+## DOC233 — 1920 population schedule, Rockford, Winnebago Co., Illinois, ED 182 sheet 1, Walnut 522
+
+Provenance: **image seen**, 7 Dec 2026 (America/New_York). NARA T625 roll **416**. Internet Archive `14thcensusofpopu416unit` page **n1067**. The roll number is the NARA catalog range for Winnebago EDs 169–184, not Soundex volume 242. Plate: `sources/census/1920-winnebago-il-ed182-sh1-walnut522-peoples.jpg` SHA-256 `6e8d1af5586a1294fb01632b15729990a2521ef796724a1434c68de392871e4d`.
+
+> State Illinois. County Winnebago. Township **Rockford Township**. Incorporated place **Rockford City**. Enumerated **2** January 1920 by **Everett Valentine**. Supervisor’s district **4**. Enumeration district **182**. Sheet **1**. The printed line numbers on this page are in the 1–50 series. The side letter in the sheet box was not separately read.
+> Street, written vertically, **Walnut St**.
+> Line **7** · house **522** · dwelling **15** · family **15** · **Peoples, Henry D.** · head · M · W · **41** · M · born Kentucky · father Kentucky · mother Kentucky
+> Line **8** · **Nora** · wife · F · W · **41** · M · born Kentucky · father Kentucky · mother Kentucky
+> This opening reads **Nora**. The initial is N. It is not the Dora reading of an earlier opening of the Soundex card.
+> Line **9** · **Earl H.** · son · M · W · single · born **Missouri**. The age cell reads **14** on a tight crop and **15** on a wider opening of the same page. The Soundex card reads **15**. The two schedule readings are not averaged, and neither is averaged with the card.
+> Line **10** · **Warren, George E.** · roomer · M · W · **32** · single · born Missouri
+> Line **11** · dwelling **16** · **Peoples**, given name read **George L.** · head · **58** · a different household. Not merged with Henry.
+
+→ **C820**. Closes **B058**. The Soundex card’s line **2** (**C809**) is not this line **7**.
+
 ## DOC009 — 1910 TN Soundex N-550 McCoy window (nil)
 Handwritten family/individual cards n2461–n2469. Sequence after Mary C (n2460): Mary D 49 Jefferson (son Layton 11); Mary M 70 Hamilton; Mek. G 50 Cheatham (Florence 19, John 17, General 16, Frances 13, William 10, Doria 6, Luther 1½); Melvin 3½ Giles (gs of Deacon George W); Melvin 54 Giles (SIL of same); Minerva 80 Robertson (gds Lona Neely, Nellie Erwin); Minnie 21 Roane (with Sam P. Sparks); Mitchell 27 Hardin (Ollie P 25, Gladys 4, Burl W 3, Royal E 1 9/12). **No McCoy.** SHA-256 n2463 `23610f8aa4c159b1b554ed1786d11f57d2f56f8a2e8994f7289ae7bd02dfca53`; n2469 `340489566090880388fa6b81ca5751c5944dcaf56a7b44f70fe560788f308586`.
