@@ -3003,5 +3003,99 @@ Provenance: **images seen**. The block inventory is `sources/soundex/pass103-192
 
 → **C797**.
 
+## DOC231 — 1920 Indiana and Kansas Soundex P-142, cards re-read 6 Dec 2026
+
+Provenance: **images seen**. The block inventory is `sources/soundex/pass104-1920-in-ks-p142-peeples-2026-12-06.txt`. These frames were opened again after the block pass. PDF page numbers are the file’s page index, the same numbering as DOC230. Illinois is not in this document.
+
+### Indiana PDF 3844 — Peoples, Bertha A. (rejected)
+- Image: `sources/soundex/in1920-p142-pdf3844-peoples-bertha-a.jpg` SHA-256 `7b618acff79e8db0ed7093870ebea8534c46d189ede599160dcb053ee8600d29`
+
+> **P142** · **Peoples, Bertha A.** — head · W · **47** · **Kentucky** · **Marion** / Indianapolis / W. Illinois **913** · vol **67** ED **145** sh **7** ln **64**
+> **Peoples, Charles R.** — son · **29** · Missouri
+> **Record, Ella J.** — mother · **68** · Kentucky
+
+→ **C800**.
+
+### Indiana PDF 3881 — Peoples, Gill L. (rejected)
+- Image: `sources/soundex/in1920-p142-pdf3881-peoples-gill-l.jpg` SHA-256 `fda1e560577bdbce3eaa899fc314a7d49f3a935548c77bbe3248ae72a8490a3f`
+
+> **P142** · **Peoples, Gill L.** — head · B · **56** · **Mississippi** · **Monroe** / Bloomington / 7th **1000** · vol **76** ED **181** sh **17** ln **91**
+> **Peoples, Nancy L.** — wife · **53** · **Kentucky**
+> An earlier opening of this frame allowed **Frances**. The filed opening reads **Nancy L.** It is not Dora.
+> **Hallie G.** — daughter · **21** · Indiana
+> **Mary M.** — daughter · **17** · Indiana
+> **Margrett E.** — daughter · **11** · Illinois
+> **Hadie H.** — daughter · **10** · Indiana
+> The daughters’ given names are as read on this opening.
+
+→ **C801**.
+
+### Kansas PDF 3030 — Peoples, Arthur (rejected)
+- Image: `sources/soundex/ks1920-p142-pdf3030-peoples-arthur.jpg` SHA-256 `e883886e9dafe3cabdde64e7e30fd41492e461db765fd56b6012e8a8f8a438c9`
+
+> **P142** · **Peoples, Arthur** — head · B · **21** · **Kansas** · **Leavenworth** / Weston / Morely **1111** · vol **57** ED **145** sh **14** ln **42**
+> **Peoples, Bertha** — wife · **18** · Kansas
+> A word in parentheses before Bertha was read as Dora and also as Mrs.
+> **Arthur** — son · **1** · Kansas
+> [infant] — **1/12** · Kansas
+
+→ **C802**.
+
+### Kansas PDF 3040 — Peebles, Claude A. (rejected)
+- Image: `sources/soundex/ks1920-p142-pdf3040-peebles-claude-cora.jpg` SHA-256 `c9b5eb10220bfd49ac7028f7aebaba0c92a3ed24272be3ba7b2974407299a194`
+
+> **P142** · **Peebles, Claude A.** — head · W · **35** · **Kansas** · **Dickinson** / N. Chestnut · vol **35** ED **81** sh **12** ln **51**
+> The city line has an ink blot. It was read McPherson. The house number is not firm.
+> **Peebles, Cora M.** — wife · **31** · **Illinois**
+
+→ **C803**.
+
+### Kansas PDF 3080 — Peoples, John (rejected)
+- Image: `sources/soundex/ks1920-p142-pdf3080-peoples-john-emma.jpg` SHA-256 `e7ab705ce60baebba916273ff0c513a98d904b4e09b26974b27493c84d81eea2`
+
+> **P142** · **Peoples, John** — head · B · **54** · **Texas** · **Crawford** / Pittsburg / Georgia **909** · vol **15** ED **102** sh **5** ln **59**
+> No middle initial H is on the card. A sheet pass read the given name as Joshua.
+> **Peoples, Emma** — wife · **50** · **Kentucky**
+> **Amanda** — daughter · **13** · Kansas
+> **Guy** — son · **10** · Kansas
+> **Rhoda** — daughter · **11** · Kansas
+> The daughter’s name is a 1920 census entry. The living root was not searched.
+
+→ **C804**.
+
+### Kansas PDF 3101 — Peoples, Samuel (rejected)
+- Image: `sources/soundex/ks1920-p142-pdf3101-peoples-samuel-dora.jpg` SHA-256 `825638e43ce091ac3ad4bd67cbfb526429977e3ff28429365d68bb1425fdfe54`
+
+> **P142** · **Peoples, Samuel** — head · W · **69** · **Ireland** · **Bourbon** · vol **7** ED **57** sh **7** ln **35**
+> **Peoples, Alice** — wife · **55** · Ireland
+> **Dora** — daughter · **25** · **Illinois**
+> **Anthony** — son · **19** · Missouri
+> **Joe** — son · **18** · Missouri
+> **Blanch** — daughter · **15** · Missouri
+
+→ **C805**.
+
+### Kansas PDF 3114 — Peoples, Virdland D. (rejected)
+- Image: `sources/soundex/ks1920-p142-pdf3114-peoples-virdland-cordella.jpg` SHA-256 `73b6f5f87ec1520586ae1321948583dba29932ad549690b74dc0846a06426bae`
+
+> **P142** · **Peoples, Virdland D.** — head · color mark read C · **47** · **Tennessee** · county read Gray · vol **23** ED **67** sh **6** ln **44**
+> The given name is as read. It is not John and not J. H.
+> **Peoples, Cordella** — wife · **38** · Tennessee
+> **Earl C.** — son · **13** · Kansas
+> **Mildred B.** — daughter · **3 6/12** · Kansas
+> **King, Tom** — hired · **26** · Texas
+
+→ **C806**.
+
+### Kansas PDF 3116 — Poppleton, Arthur (rejected; wrong code)
+- Image: `sources/soundex/ks1920-p143-pdf3116-poppleton-arthur-nora.jpg` SHA-256 `abc6620751e8ac6c6cd3252b640b80b723bc9edb663e469cef2863086dc50a79`
+
+> **P143** · **Poppleton, Arthur** — head · W · **42** · **Kansas** · **Wyandotte** / Kansas City / street read Munsee **2410** · vol **70** ED **163** sh **9** ln **61**
+> **Poppleton, Nora** — wife · **42** · **Ohio**
+> **Fay** — son · about **20** · Kansas
+> The code is P143. This card is outside the P142 run.
+
+→ **C807**.
+
 ## DOC009 — 1910 TN Soundex N-550 McCoy window (nil)
 Handwritten family/individual cards n2461–n2469. Sequence after Mary C (n2460): Mary D 49 Jefferson (son Layton 11); Mary M 70 Hamilton; Mek. G 50 Cheatham (Florence 19, John 17, General 16, Frances 13, William 10, Doria 6, Luther 1½); Melvin 3½ Giles (gs of Deacon George W); Melvin 54 Giles (SIL of same); Minerva 80 Robertson (gds Lona Neely, Nellie Erwin); Minnie 21 Roane (with Sam P. Sparks); Mitchell 27 Hardin (Ollie P 25, Gladys 4, Burl W 3, Royal E 1 9/12). **No McCoy.** SHA-256 n2463 `23610f8aa4c159b1b554ed1786d11f57d2f56f8a2e8994f7289ae7bd02dfca53`; n2469 `340489566090880388fa6b81ca5751c5944dcaf56a7b44f70fe560788f308586`.
