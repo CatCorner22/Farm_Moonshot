@@ -1,0 +1,45 @@
+Pass 105, Illinois — 6 Dec 2026 (America/New_York)
+1920 Soundex P-142 on NARA M1559 reel 343.
+Question: a J. H. Peeples / Peoples / Peebles with a wife Dora, born Kentucky, about 48.
+This does not disprove an unread 15 Jan 1917 license.
+
+IA soundex1920il343
+https://archive.org/download/soundex1920il343/soundex1920il343.pdf
+372,100,836 bytes. 5,544 pages. Confirmed this pass. OCR empty. Tesseract was not used. The full PDF is not committed.
+
+Code boundary, parent-seen
+  PDF 4555 is already P142 (Poplawski, Adam).
+  PDF 5295 is still P142 (Poplaski, Z).
+  PDF 5297 is dark film.
+  PDF 5298 is P143 (Povilaites, Adolph).
+  PDF 5305 is still P143.
+  An earlier bracket that put the code change at PDF 5305 is late. The change is on PDF 5298. Last P142 household card seen is PDF 5295.
+
+Contact sheets of PDF 4555–5309 were read.
+Sheet readers
+  4555–4650: bc-47eadc04-9d84-589a-9e90-8bbca856b78c
+  4651–4746: bc-80976631-6c8a-5fa1-bf9a-91164ed89c73
+  4747–4842: bc-c4bc4241-b764-5549-b144-53b4f70ce585
+  4843–4938: bc-6b925b67-67f3-5c6a-869a-3b5004120254
+  4939–5034: bc-07e455a5-2ae1-568c-af66-aba582632711
+  5035–5130: bc-db669e4f-278b-5ad1-bfc9-1d70973b0727
+  5131–5226: bc-96d144e7-18b8-5425-ab53-8af7798a9f38
+  5227–5309: bc-5654e0fc-c6dc-5956-8981-ab3fc9332ac3
+
+Not a clean frame
+  PDF 5192 is inside the P142 run. Higher contrast still leaves the name, age, birthplace, and family unreadable.
+  PDF 4727, Peoples, Frank, color B. The wife’s given name is not firm. Her birthplace reads Illinois.
+  PDF 4738, Peoples, Francis M. The wife’s given name is not firm. She is 47, born Illinois.
+  PDF 4813, Peoples, Henry D. This opening reads the wife as Nora. An earlier opening of the same frame read Dora. She is 41, born Kentucky. The head is Henry D.
+
+Parent corrections that change a sheet draft
+  PDF 4813 wife: Nora on the filed opening; Dora on an earlier opening. Head Henry D., both ages 41, Kentucky, son Earl H. 15 Missouri.
+  PDF 4854 was called washed out. This opening reads James T., age 45, Illinois, and a wife Doherty, Lina, 41, Missouri.
+  PDF 5131 is John F., age 45, not John K. age 42. Wife Emma, 27, Illinois.
+  PDF 4945 is Warren County, Monmouth, wife Emma C., 41, Missouri. A sheet pass had said Vermont and Wisconsin.
+  PDF 5298, not 5305, is the first P143 card seen.
+
+Result
+  No readable card is J. H. Peeples with a wife Dora born Kentucky, about 48.
+  C808 is the negative. C809–C819 are the cards a later reader would reopen.
+  Living root Amanda was not searched. living-reference2 is still an empty stub.

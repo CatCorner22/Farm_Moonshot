@@ -3097,5 +3097,129 @@ Provenance: **images seen**. The block inventory is `sources/soundex/pass104-192
 
 → **C807**.
 
+## DOC232 — 1920 Illinois Soundex P-142, cards re-read 6 Dec 2026
+
+Provenance: **images seen**. The block inventory is `sources/soundex/pass105-1920-il-p142-peeples-2026-12-06.txt`. These frames were opened again after the block pass. PDF page numbers are the file’s page index. PDF **5192** is not transcribed: the name, age, and birthplace are not readable.
+
+### Illinois PDF 4813 — Peoples, Henry D. (rejected as the J. H. household)
+- Image: `sources/soundex/il1920-p142-pdf4813-peoples-henry-d.jpg` SHA-256 `8c261c8d7897efc8ff5f60d4550408f84e3ce427a815d3cb21cc9cae75fd087b`
+
+> **P142** · **Peoples, Henry D.** — head · W · **41** · **Kentucky** · **Winnebago** / Rockford / Walnut **522** · vol **242** ED **182** sh **1** ln **2**
+> **Peoples, Nora** — wife · **41** · **Kentucky**
+> This opening reads **Nora**. An earlier opening of the same frame read **Dora**. The two readings are not averaged.
+> **Earl H.** — son · **15** · Missouri
+> **Warren, George E.** — relationship R · **32** · Missouri
+
+→ **C809**. The original schedule is **B058**.
+
+### Illinois PDF 4854 — Peoples, James T. (rejected)
+- Image: `sources/soundex/il1920-p142-pdf4854-peoples-james-t.jpg` SHA-256 `bace00f3a0db1e24bfc1725964c9a7d47a9b02f99502b8c15c97a2c640d8a333`
+
+> **P142** · **Peoples, James T.** — head · W · age faint, read **45** · birthplace faint, read **Illinois** · **Macoupin** / Carlinville / Main **220** · vol **150** ED **30** sh **9** ln **63**
+> A sheet pass could not read the age or the birthplace.
+> **Doherty, Lina** — wife · **41** · **Missouri**
+> The given name was also read Lena. The surname on this line is Doherty.
+
+→ **C810**.
+
+### Illinois PDF 4855 — Peoples, James L. (rejected)
+- Image: `sources/soundex/il1920-p142-pdf4855-peoples-james-l-rose.jpg` SHA-256 `53efe17a7fd0a3825eb29abf8f4a7149a7ffb5e41956c1627f86b4b5fd14b9b6`
+
+> **P142** · **Peoples, James L.** — head · W · **58** · **Alabama** · **Jefferson** · vol **161** ED **124** sh **7** ln **41**
+> **Peoples, Rose R.** — wife · **48** · **Illinois**
+> **Thelma B.** — daughter · **8** · Illinois
+
+→ **C811**.
+
+### Illinois PDF 5131 — Peebles, John F. (rejected)
+- Image: `sources/soundex/il1920-p142-pdf5131-peebles-john-f-emma.jpg` SHA-256 `187cb9bb599bdfe36ab031c1b191e78c20b8eb44a79d668bfc44c90077d7066b`
+
+> **P142** · **Peebles, John F.** — head · W · **45** · **Illinois** · **Madison** / Collinsville / house **122** · vol **152** ED **24** sh **4** ln **31**
+> A sheet pass read the initial as K and the age as 42.
+> **Peebles, Emma** — wife · **27** · Illinois
+> **Keith** — son · **4** · Illinois
+> **Reynolds, Leland** — **2** · Illinois
+> A fourth line reads Land W. Logan. Relationship, age, and birthplace are blank.
+
+→ **C812**.
+
+### Illinois PDF 5171 — Peoples, Jack (rejected)
+- Image: `sources/soundex/il1920-p142-pdf5171-peoples-jack.jpg` SHA-256 `e1e7916905e66b1f898ca4d6e837365b8fc49f7bd34715a5229827d5136a5f40`
+
+> **P142** · **Peoples, Jack** — head · B · **48** · **Missouri** · city **Benton** / house **148** · vol **51** sh **11** ln **74**
+> The county is inked over.
+> Wife — given name blotted. It does not read Dora. · **42** · **Tennessee**
+> Son — given name not firm · about **10** · Tennessee
+
+→ **C813**.
+
+### Illinois PDF 4898 — Pavlik, John (rejected)
+- Image: `sources/soundex/il1920-p142-pdf4898-pavlik-john-dora.jpg` SHA-256 `1574206293ba5414c94c9b84ea430c126fc21b8761251361e501628466bced29`
+
+> **P142** · **Pavlik, John** — head · W · **39** · **Austrian Poland** · **Cook** / Chicago / 14th **536** · vol **70** ED **1111** sh **3** ln **68**
+> **Pavlik, Dora** — wife · **32** · Austrian Poland
+> **Sabrina** — daughter · **14** · Austrian Poland
+> **Kate** — daughter · **10** · Austrian Poland
+> **Theodore** — son · **9** · Austrian Poland
+> **Josie** — daughter · **6** · Austrian Poland
+
+→ **C814**.
+
+### Illinois PDF 4904 — Poppleton, John (rejected)
+- Image: `sources/soundex/il1920-p142-pdf4904-poppleton-john-cora.jpg` SHA-256 `34e502691d400d0a18c596c3c2e6e529340116f6c368c90e5fa80ebbf0cab259`
+
+> **P142** · **Poppleton, John** — head · W · **57** · **England** · **Fulton** / Canton / North 4th **607** · vol **184** ED **103** sh **1** ln **33**
+> **Poppleton, Cora** — wife · **37** · **Illinois**
+> **Edwin** — son · **15** · Illinois
+> A son, given name Charles. Age **12** on this opening and **13** on the sheet pass. Illinois.
+> **Richard** — son · **4** · Illinois
+> **Loretta** — daughter · **2 6/12** · Illinois
+
+→ **C815**.
+
+### Illinois PDF 4824 — Peebles, J. B. (rejected)
+- Image: `sources/soundex/il1920-p142-pdf4824-peebles-jb-edna.jpg` SHA-256 `9b8607b28cb6c5301ce3b048cee4e9208588b449eab8862e0c3692d720b201b6`
+
+> **P142** · **Peebles, J. B.** — head · W · **57** · **Kentucky** · **Macon** · vol **186** ED **64** sh **1** ln **45**
+> **Peebles, Edna** — wife · **45** · **Illinois**
+> A son. Age **11** on this opening and **17** on an earlier opening. The two readings are not averaged. Illinois.
+> A daughter, given name read Bertha and also Bella · **14** · Illinois
+> **Lydia** — daughter · **12** · Illinois
+> **Jessie** — daughter · **4/12** · Illinois
+
+→ **C816**.
+
+### Illinois PDF 4643 — Peebles, Bird L. (rejected)
+- Image: `sources/soundex/il1920-p142-pdf4643-peebles-bird-winnie.jpg` SHA-256 `2ab48f46cd209c7e8cb759f31f51b901961ea05aa6f6598c0865f6b43074638b`
+
+> **P142** · **Peebles, Bird L.** — head · W · **50** · **Illinois** · **Morgan** / Waverly / N. College Ave **104** · vol **200** ED **110** sh **2** ln **6**
+> **Peebles, Winnie** — wife · **23** · **Kentucky**
+> **Harold H.** — son · **10** · Illinois
+> **Charles H.** — son · **10** · Illinois
+
+→ **C817**.
+
+### Illinois PDF 4727 — Peoples, Frank (wife’s given name not firm)
+- Image: `sources/soundex/il1920-p142-pdf4727-peoples-frank.jpg` SHA-256 `f7617a6effb47d1ffd2763ee74c70b92c7377497b8da6fa4a32ccd860a2d9386`
+
+> **P142** · **Peoples, Frank** — head · B · age about **42**, not firm · vol **183** ED **85** sh **4** ln **57**
+> Wife — given name not firm. Hoda, Dora, and Ida were all still possible. Birthplace **Illinois**.
+> The children on the card were born in Illinois.
+> The wife’s given name is not a diplomatic reading.
+
+→ **C818**.
+
+### Illinois PDF 4738 — Peoples, Francis M. (wife’s given name not firm)
+- Image: `sources/soundex/il1920-p142-pdf4738-peoples-francis-m.jpg` SHA-256 `b7bcc874b02bae99d3dae9cd7762aac499b65dc3d2a89db4aab5b4160a155131`
+
+> **P142** · **Peoples, Francis M.** — head · W · **51** · **Ohio** · **Tazewell** · vol **230** ED **183** sh **4** ln **18**
+> Wife — given name not firm. Jane and Cora were both allowed. · **47** · **Illinois**
+> **John** — son · **21** · Illinois
+> **Lloyd** — son · **19** · Illinois
+> A child, given name read Lola and also Lolo · **17** · Illinois
+> **Ralph L.** — son · **15** · Illinois
+
+→ **C819**.
+
 ## DOC009 — 1910 TN Soundex N-550 McCoy window (nil)
 Handwritten family/individual cards n2461–n2469. Sequence after Mary C (n2460): Mary D 49 Jefferson (son Layton 11); Mary M 70 Hamilton; Mek. G 50 Cheatham (Florence 19, John 17, General 16, Frances 13, William 10, Doria 6, Luther 1½); Melvin 3½ Giles (gs of Deacon George W); Melvin 54 Giles (SIL of same); Minerva 80 Robertson (gds Lona Neely, Nellie Erwin); Minnie 21 Roane (with Sam P. Sparks); Mitchell 27 Hardin (Ollie P 25, Gladys 4, Burl W 3, Royal E 1 9/12). **No McCoy.** SHA-256 n2463 `23610f8aa4c159b1b554ed1786d11f57d2f56f8a2e8994f7289ae7bd02dfca53`; n2469 `340489566090880388fa6b81ca5751c5944dcaf56a7b44f70fe560788f308586`.
