@@ -17,3 +17,17 @@ The reconstruction and year grid were already incorporated by #39. Its subsequen
 - [variants/pr-34/research/dora-ella-newnam/SOURCE-INDEX.md](../../variants/pr-34/research/dora-ella-newnam/SOURCE-INDEX.md)
 - [variants/pr-34/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-34/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
 - [variants/pr-34/research/dora-ella-newnam/sources/SOURCE-INVENTORY.tsv](../../variants/pr-34/research/dora-ella-newnam/sources/SOURCE-INVENTORY.tsv)
+
+## [Dora wrap-up: close B051 Luther 1945 and B052 Shelby 1913](https://github.com/CatCorner22/Farm_Moonshot/pull/35)
+
+PR #35 at `cfe03b0121cb887278e2a95f585fa3f73c8b52cc` adds 18 files, including any alternate editions.
+
+- [variants/pr-35/research/dora-ella-newnam/01-plan.md](../../variants/pr-35/research/dora-ella-newnam/01-plan.md)
+- [variants/pr-35/research/dora-ella-newnam/02-log.md](../../variants/pr-35/research/dora-ella-newnam/02-log.md)
+- [variants/pr-35/research/dora-ella-newnam/03-timeline.md](../../variants/pr-35/research/dora-ella-newnam/03-timeline.md)
+- [variants/pr-35/research/dora-ella-newnam/04-evidence.md](../../variants/pr-35/research/dora-ella-newnam/04-evidence.md)
+- [variants/pr-35/research/dora-ella-newnam/06-dossier.md](../../variants/pr-35/research/dora-ella-newnam/06-dossier.md)
+- [variants/pr-35/research/dora-ella-newnam/11-backlog.md](../../variants/pr-35/research/dora-ella-newnam/11-backlog.md)
+- [variants/pr-35/research/dora-ella-newnam/13-chat-review.md](../../variants/pr-35/research/dora-ella-newnam/13-chat-review.md)
+- [variants/pr-35/research/dora-ella-newnam/SOURCE-INDEX.md](../../variants/pr-35/research/dora-ella-newnam/SOURCE-INDEX.md)
+- [variants/pr-35/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-35/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
