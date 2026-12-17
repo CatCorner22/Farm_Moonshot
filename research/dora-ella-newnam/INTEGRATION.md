@@ -52,3 +52,21 @@ PR #36 at `ebbcb67d1bb0ff93c31ae0f52273aec928d0d6bd` adds 20 files, including an
 - [variants/pr-36/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-latest.docx](../../variants/pr-36/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-latest.docx)
 - [variants/pr-36/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-working-2026-10-31.docx](../../variants/pr-36/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-working-2026-10-31.docx)
 - [variants/pr-36/research/dora-ella-newnam/sources/authored/PROVENANCE.md](../../variants/pr-36/research/dora-ella-newnam/sources/authored/PROVENANCE.md)
+
+## [Dora Ella Newnam: GPS intensive reconstruction (chat review + case files)](https://github.com/CatCorner22/Farm_Moonshot/pull/30)
+
+PR #30 at `32eb8ea91c6b0af8b7ee9907c9afcca0d1e46fd5` adds 756 files, including any alternate editions.
+
+- [variants/pr-30/research/dora-ella-newnam/02-log.md](../../variants/pr-30/research/dora-ella-newnam/02-log.md)
+- [variants/pr-30/research/dora-ella-newnam/03-timeline.md](../../variants/pr-30/research/dora-ella-newnam/03-timeline.md)
+- [variants/pr-30/research/dora-ella-newnam/04-evidence.md](../../variants/pr-30/research/dora-ella-newnam/04-evidence.md)
+- [variants/pr-30/research/dora-ella-newnam/06-dossier.md](../../variants/pr-30/research/dora-ella-newnam/06-dossier.md)
+- [variants/pr-30/research/dora-ella-newnam/07-conflicts.md](../../variants/pr-30/research/dora-ella-newnam/07-conflicts.md)
+- [variants/pr-30/research/dora-ella-newnam/08-transcriptions.md](../../variants/pr-30/research/dora-ella-newnam/08-transcriptions.md)
+- [variants/pr-30/research/dora-ella-newnam/10-visuals.md](../../variants/pr-30/research/dora-ella-newnam/10-visuals.md)
+- [variants/pr-30/research/dora-ella-newnam/11-backlog.md](../../variants/pr-30/research/dora-ella-newnam/11-backlog.md)
+- [variants/pr-30/research/dora-ella-newnam/12-image-gallery.md](../../variants/pr-30/research/dora-ella-newnam/12-image-gallery.md)
+- [variants/pr-30/research/dora-ella-newnam/13-chat-review.md](../../variants/pr-30/research/dora-ella-newnam/13-chat-review.md)
+- [variants/pr-30/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx](../../variants/pr-30/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx)
+- [variants/pr-30/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-30/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
+- [variants/pr-30/research/dora-ella-newnam/sources/INVENTORY.txt](../../variants/pr-30/research/dora-ella-newnam/sources/INVENTORY.txt)
