@@ -31,3 +31,24 @@ PR #35 at `cfe03b0121cb887278e2a95f585fa3f73c8b52cc` adds 18 files, including an
 - [variants/pr-35/research/dora-ella-newnam/13-chat-review.md](../../variants/pr-35/research/dora-ella-newnam/13-chat-review.md)
 - [variants/pr-35/research/dora-ella-newnam/SOURCE-INDEX.md](../../variants/pr-35/research/dora-ella-newnam/SOURCE-INDEX.md)
 - [variants/pr-35/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-35/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
+
+## [Dora Word archive, family TOC, and 1921/1929 Ola physician lists](https://github.com/CatCorner22/Farm_Moonshot/pull/36)
+
+PR #36 at `ebbcb67d1bb0ff93c31ae0f52273aec928d0d6bd` adds 20 files, including any alternate editions.
+
+- [variants/pr-36/research/dora-ella-newnam/00-intake.md](../../variants/pr-36/research/dora-ella-newnam/00-intake.md)
+- [variants/pr-36/research/dora-ella-newnam/01-plan.md](../../variants/pr-36/research/dora-ella-newnam/01-plan.md)
+- [variants/pr-36/research/dora-ella-newnam/02-log.md](../../variants/pr-36/research/dora-ella-newnam/02-log.md)
+- [variants/pr-36/research/dora-ella-newnam/03-timeline.md](../../variants/pr-36/research/dora-ella-newnam/03-timeline.md)
+- [variants/pr-36/research/dora-ella-newnam/04-evidence.md](../../variants/pr-36/research/dora-ella-newnam/04-evidence.md)
+- [variants/pr-36/research/dora-ella-newnam/06-dossier.md](../../variants/pr-36/research/dora-ella-newnam/06-dossier.md)
+- [variants/pr-36/research/dora-ella-newnam/07-conflicts.md](../../variants/pr-36/research/dora-ella-newnam/07-conflicts.md)
+- [variants/pr-36/research/dora-ella-newnam/11-backlog.md](../../variants/pr-36/research/dora-ella-newnam/11-backlog.md)
+- [variants/pr-36/research/dora-ella-newnam/FAMILY-TOC.md](../../variants/pr-36/research/dora-ella-newnam/FAMILY-TOC.md)
+- [variants/pr-36/research/dora-ella-newnam/SOURCE-INDEX.md](../../variants/pr-36/research/dora-ella-newnam/SOURCE-INDEX.md)
+- [variants/pr-36/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx](../../variants/pr-36/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx)
+- [variants/pr-36/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-36/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
+- [variants/pr-36/research/dora-ella-newnam/sources/SOURCE-INVENTORY.tsv](../../variants/pr-36/research/dora-ella-newnam/sources/SOURCE-INVENTORY.tsv)
+- [variants/pr-36/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-latest.docx](../../variants/pr-36/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-latest.docx)
+- [variants/pr-36/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-working-2026-10-31.docx](../../variants/pr-36/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-working-2026-10-31.docx)
+- [variants/pr-36/research/dora-ella-newnam/sources/authored/PROVENANCE.md](../../variants/pr-36/research/dora-ella-newnam/sources/authored/PROVENANCE.md)
