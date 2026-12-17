@@ -1,0 +1,53 @@
+Pass 104, Indiana and Kansas — 6 Dec 2026 (America/New_York)
+1920 Soundex P-142 in Indiana and Kansas.
+Question: a J. H. Peeples / Peoples / Peebles with a wife Dora, born Kentucky, about 45–52.
+Illinois is downloaded and not filed in this note. This does not disprove an unread 15 Jan 1917 license.
+
+Full PDFs were downloaded and are not committed. OCR on these reels is empty. Tesseract was not used.
+
+Indiana
+  IA soundex1920in154
+  https://archive.org/download/soundex1920in154/soundex1920in154.pdf
+  454,360,806 bytes. 5,585 pages.
+  NARA 1920 Soundex M1560 reel 154. Published range on the reel: O-600 through P-200.
+  Parent code checks: PDF 3780 is P140 (Peffley, Richard). PDF 3824 is blank film. PDF 3825 is Pavlak, Adolph, age 6; the corner code on that frame was not firm. Clear P142 is on PDF 3844, 3881, and 3996. PDF 3874 is a Kodak service target, not a household. PDF 3997 is blank. PDF 3998 is P146 (Pevler, Addison).
+  Contact sheets of PDF 3790–4049 were read.
+  Sheet readers reported a blank at PDF 3808, which was not re-opened and sits before the Pavlak card. Frames at 4001, 4015, and 4048 were called faint; they are after the P142 run and were not re-opened.
+
+Kansas
+  IA soundex1920ks087
+  https://archive.org/download/soundex1920ks087/soundex1920ks087.pdf
+  338,126,020 bytes. 5,666 pages.
+  NARA 1920 Soundex M1562 reel 87. Published range on the reel: O-520 through P-230.
+  Parent code checks, using the yellow PDF index (a sheet reader said those labels were one page high; that correction is wrong): PDF 3026 is P140 (Peffly, William B.). PDF 3028 is P142 (Papelka, Agnes, not Peeples). PDF 3114 is still P142. PDF 3115 is blank. PDF 3116 is P143 (Poppleton). PDF 3120 is P144 (Popplewell, Charles Wm.).
+  Contact sheets of PDF 2990–3124 were read.
+  Sheet readers reported blanks at 2997, 3016, and 3027, a washed-out frame at 3004, and a clipped left edge at 3058. Those five were not re-opened. 3058 is inside the P142 run.
+
+Illinois, not filed
+  IA soundex1920il343
+  https://archive.org/download/soundex1920il343/soundex1920il343.pdf
+  372,100,836 bytes. 5,544 pages.
+  NARA 1920 Soundex M1559 reel 343.
+  Parent code checks already made, cards not yet filed: PDF 4545 is still P141. P142 is on the frame by PDF 4565 and still at PDF 5290. P143 is on the frame by PDF 5305.
+  Contact sheets of PDF 4555–5309 were built (126 sheets). The reading of those sheets is not in this note. No Illinois nil is claimed here.
+
+Sheet readers
+  Indiana 3790–3855: bc-1231972b-e485-57a9-8d2a-00943094337e
+  Indiana 3856–3921: bc-32a6bd17-76a3-51b7-ba62-8ba117c14f05
+  Indiana 3922–3987: bc-87238e31-90f9-5f1b-a71a-bf2473fd5812
+  Indiana 3988–4049: bc-ed299a5d-27d8-5471-a5f1-74135da0dc03
+  Kansas 2990–3037: bc-86ee9e92-c946-504d-b5d8-e78130bbeb8e
+  Kansas 3038–3085: bc-69a04c69-e75f-5853-a20c-301f00b8d5dd
+  Kansas 3086–3124: bc-7e71d3a3-211d-538d-82ec-fedef191434d
+
+Parent corrections of the sheet drafts
+  Indiana PDF 3874 looked unreadable on a contact sheet. The full frame is a Kodak service target.
+  Indiana PDF 3881: the wife’s given name reads Nancy L. on the opening filed here. An earlier opening of the same frame allowed Frances. It is not Dora either way.
+  Kansas PDF labels: one reader added 1 to the yellow PDF index. The yellow number is the file index. PDF 3026 is P140. PDF 3116 is P143.
+  Kansas PDF 3080: a sheet pass read the head as Joshua. The full frame reads John. No middle initial H is on the card.
+  Kansas PDF 3030: a mark in parentheses before the wife’s name Bertha was read as Dora and also as Mrs. She is 18, born Kansas.
+
+Nil
+  No readable P-142 card in the Indiana or Kansas windows is a J. H. Peeples of Ola with a wife Dora born Kentucky, about 48.
+  The 15 Jan 1917 book page was not opened. Do not print a third marriage.
+  Living root Amanda was not searched. living-reference2 is an empty stub. No health file was opened.

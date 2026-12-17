@@ -1,0 +1,35 @@
+Pass 101 — 5 Dec 2026 (America/New_York)
+1920 Arkansas Soundex, P-142 (Peebles / Peeples / Peoples / Pebbles)
+
+Repository: Internet Archive item soundex1920ar087
+NARA 1920 Soundex (container title on the sibling reel calls the series M1550), Reel 87
+Range on the reel label: O-350 Ollie R. through P-160 Zora
+PDF: https://archive.org/download/soundex1920ar087/soundex1920ar087.pdf
+HTTP 200, 134,846,655 bytes, 5,537 pages. OCR derivatives on the item are empty. pdfinfo was not installed; page count is from PyMuPDF.
+
+What was read
+- Contact sheets of PDF pages 4988–5299 (six cards per sheet).
+- Full frames re-read by the parent pass: 5007, 5008, 5046, 5083, 5095, 5112, 5117, 5208.
+- Code path used to find the block: p.201 = O-400; p.2501 = O-520; p.3900 = O-640; p.4250 = P-000; p.4420 = P-100; p.4900 = P-125; p.5020 = P-142; p.5200 = P-142; p.5209 = P-146; p.5222 = P-145.
+
+P-142 readable household cards sit about PDF 5008–5207.
+Unreadable frames (boosted; no handwriting recovered): PDF 5007 and PDF 5208.
+PDF 5094 is a Soundex trademark divider, not a census card.
+
+Result against Dora Ella Newnam (b. Aug 1871 KY; if the unread 1917 license is real she would be Mrs. Peeples, about 48, in Jan 1920)
+- No readable card is a J. H. Peeples / Peoples / Peebles of Ola or Yell County with a wife Dora born Kentucky.
+- The only head whose given name reads Dora in this block is Peoples, Dora W., a man, 57, born Texas, Logan County, wife Mary J., 43, Texas (PDF 5046). Rejected.
+- Age-42 heads in the J window fail the wife test: J. L. Peoples, wife Helen, 50, Mississippi (PDF 5095); Joe H. Peoples, 42, Georgia, Pulaski County, Little Rock, wife Susie, 27, South Carolina (PDF 5112).
+- John H. Peoples, 35, Sebastian County, Fort Smith, wife Collie; a daughter is named Ola (PDF 5117). The given name Ola is not the town. Rejected.
+- PDF 5008 was first called Yell County. The full frame reads Dallas County, Albert Peoples, wife Jannie, 35, Arkansas. Not Yell.
+- PDF 5083, Peoples, H. B., color B, 43, Mississippi, wife Rena, 36, Mississippi. The county word is not stable across two views of the same frame. The wife, color, and birthplace fail either way.
+
+This negative does not prove the 15 Jan 1917 license is false. It proves she was not found on the readable Arkansas P-142 cards as that man's wife in January 1920.
+
+Book images still not seen (FamilySearch returned 401 to an unsigned session; no free transcription of these two pages was found on 5 Dec 2026):
+- Yell Marriage Book K, p. 333, asserted license 9 Jan 1917, J. H. Peeples of Ola, 39, and Mrs. Dora Newman of Ola, 42. ark:/61903/1:1:NMYR-YXX and image ark:/61903/3:1:S3HY-DTWQ-TP9.
+- Yell marriages 1919–1940, pp. 204–205, asserted license 15 Mar 1922, F. A. Stone, 63, Plainview, and Dora Newman, 50, Ola. ark:/61903/1:1:NM17-V5S and image ark:/61903/3:1:S3HT-62QS-G3H.
+
+Those two readings are taken from an authored Drive biography (fileId 1kkbYihLbMqThTIWK27MFvP1Lvenbc95o, version 2.21, 29 Oct 2026), footnotes 19 and 26. They are leads. They are not transcriptions made from images in this case.
+
+living-reference2 skill file was opened. It contains no workflow. Citations for this pass are the case register rows S416–S417 and C765–C774. No health file was opened.

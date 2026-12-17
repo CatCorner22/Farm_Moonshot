@@ -1,0 +1,30 @@
+Pass 107 — 1900 S-415 leftover J (Indiana) and Tim/Timothy (Missouri)
+Date: 7 Dec 2026 (America/New_York)
+Target C244: 1910 Letha Sullivan, 12, nurse, Jesse Conrad, Liberty Twp, Bollinger Co. MO. Father reported Indiana-born. A ~0–2 child in June 1900 sits on a parent card.
+
+Hunt strings: Letha / Letta / Lethia / Lettie / Litha / Viola / Lottie / Leta. Also every girl ~0–2. Do not merge. Hard Rule 3.
+
+Reels (card images seen; full reel PDFs not downloaded):
+  soundex1900in208 rot 0
+    leftover J n1206–1222 (John divider is n1223)
+    Julia through Kate / Katherine n1366–1389 (L section was expected at n1390)
+  soundex1900mo249 rot 0, frames inverted to read
+    Tim / Timothy n0127–0159 (Thomas walk had ended at n0126; W leftover starts n0160)
+
+Parent walk is the authority. A first sheet opening of n1208 that put children at ages 6 and 4 is withdrawn: the family column is Edith F 15, Henry T brother 62, servant Ida P 21, nephew Noah 16. A tight crop of n0149 that read Mary as Feb 1899 age 1 is withdrawn: the full row is Feb 1888 age 12. Those two readings are not averaged.
+
+Verified rejects (all not C244):
+  IN n1214 Jesse Aug 1862 37 Indiana, Bartholomew / Jackson Twp + Bertha M D Sept 1897 2 Indiana
+  IN n1219 Jessen Mar 1866 34 Indiana + Nora C D Dec 1893 6; William B S 3; Charles E S Feb 1898 2
+  IN n1212 continuation: Lawrence GS May 1897 3 Indiana (grandson, not a daughter)
+  IN n1378 Julia A Sept 1820 79 Ohio + Letetia F D Aug 1845 54
+  MO n0127 Thompson N Oct 1845 54 Indiana, Dade / Rock Prairie + Mary A 12, Robert H 10, Charles H 5
+  MO n0135 Maggie D Dec 1894 5 Illinois (youngest girl on that card)
+  MO n0147 Linna D Mar 1890 10 and Lillian D Apr 1892 8
+  MO n0149 Timothy May 1846 54 Ireland + Florence D Sept 1894 5; Mary D Feb 1888 12
+  MO n0158 Sarah E D Oct 1892 7; Joe A S Mar 1896 4
+
+Hunt-string Letha/Letta/Lethia/Lettie/Litha/Viola/Lottie/Leta at age ~0–2: NIL on these three ranges.
+No Bollinger household in the ranges.
+
+Residual after this pass: leftover I, K, P, R, and the J/T gaps on the states not walked here. B049 film. B055 book images.
