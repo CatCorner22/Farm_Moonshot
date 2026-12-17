@@ -70,3 +70,24 @@ PR #30 at `32eb8ea91c6b0af8b7ee9907c9afcca0d1e46fd5` adds 756 files, including a
 - [variants/pr-30/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx](../../variants/pr-30/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx)
 - [variants/pr-30/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-30/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
 - [variants/pr-30/research/dora-ella-newnam/sources/INVENTORY.txt](../../variants/pr-30/research/dora-ella-newnam/sources/INVENTORY.txt)
+
+## [Pass 100: IL leftover M closed; leftover M now closed on six states](https://github.com/CatCorner22/Farm_Moonshot/pull/31)
+
+PR #31 at `11269b9486c6bc6e41a5a079f052f909edef897a` adds 419 files, including any alternate editions.
+
+- [variants/pr-31/research/dora-ella-newnam/01-plan.md](../../variants/pr-31/research/dora-ella-newnam/01-plan.md)
+- [variants/pr-31/research/dora-ella-newnam/02-log.md](../../variants/pr-31/research/dora-ella-newnam/02-log.md)
+- [variants/pr-31/research/dora-ella-newnam/03-timeline.md](../../variants/pr-31/research/dora-ella-newnam/03-timeline.md)
+- [variants/pr-31/research/dora-ella-newnam/04-evidence.md](../../variants/pr-31/research/dora-ella-newnam/04-evidence.md)
+- [variants/pr-31/research/dora-ella-newnam/06-dossier.md](../../variants/pr-31/research/dora-ella-newnam/06-dossier.md)
+- [variants/pr-31/research/dora-ella-newnam/07-conflicts.md](../../variants/pr-31/research/dora-ella-newnam/07-conflicts.md)
+- [variants/pr-31/research/dora-ella-newnam/08-transcriptions.md](../../variants/pr-31/research/dora-ella-newnam/08-transcriptions.md)
+- [variants/pr-31/research/dora-ella-newnam/11-backlog.md](../../variants/pr-31/research/dora-ella-newnam/11-backlog.md)
+- [variants/pr-31/research/dora-ella-newnam/12-image-gallery.md](../../variants/pr-31/research/dora-ella-newnam/12-image-gallery.md)
+- [variants/pr-31/research/dora-ella-newnam/SOURCE-INDEX.md](../../variants/pr-31/research/dora-ella-newnam/SOURCE-INDEX.md)
+- [variants/pr-31/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx](../../variants/pr-31/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx)
+- [variants/pr-31/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-31/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
+- [variants/pr-31/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.pdf](../../variants/pr-31/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.pdf)
+- [variants/pr-31/research/dora-ella-newnam/book/README.md](../../variants/pr-31/research/dora-ella-newnam/book/README.md)
+- [variants/pr-31/research/dora-ella-newnam/sources/INVENTORY.txt](../../variants/pr-31/research/dora-ella-newnam/sources/INVENTORY.txt)
+- [variants/pr-31/scripts/dora_plates.py](../../variants/pr-31/scripts/dora_plates.py)

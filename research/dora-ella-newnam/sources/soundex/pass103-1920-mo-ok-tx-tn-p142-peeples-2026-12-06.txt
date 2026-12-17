@@ -1,0 +1,68 @@
+Pass 103 — 6 Dec 2026 (America/New_York)
+1920 Soundex P-142 in Missouri, Oklahoma, Texas, and Tennessee.
+Question: a J. H. Peeples / Peoples / Peebles with a wife Dora, born Kentucky, about 45–52.
+This does not disprove an unread 15 Jan 1917 license.
+
+Full PDFs were downloaded and are not committed. OCR on these reels is empty. Tesseract was not used.
+
+Missouri
+  IA soundex1920mo181
+  https://archive.org/download/soundex1920mo181/soundex1920mo181.pdf
+  275,467,724 bytes. 5,533 pages.
+  Volume field: Missouri M1571 Reel 181. P-140 Agnes--P-230 Everett P.
+  Parent code checks: PDF 70 and 71 and 80 and 85 are still P140. PDF 89 is P142. PDF 260 and 270 are P142. PDF 278 is P144 Popplewell.
+  Contact sheets of PDF 72–321 were read.
+  Sheet readers reported blank or card-back frames at PDF 152, 211, and 256, and unreadable member lines at 276. Those four frames were not re-opened.
+
+Oklahoma
+  IA soundex1920ok105
+  https://archive.org/download/soundex1920ok105/soundex1920ok105.pdf
+  206,902,194 bytes. 2,184 pages.
+  Volume field: Oklahoma M1582 Reel 105. P-120 A.--P-300 Issac.
+  Parent code checks: PDF 180 is P140. PDF 209 and 216 are P142. PDF 245 is P146. PDF 310 is P150.
+  Sheet readers: P142 runs PDF 182–241. P146 begins PDF 242. One card inside the run, PDF 238, is P145 Poplin. No blank page reported in PDF 180–251.
+
+Texas
+  IA soundex1920tx248
+  https://archive.org/download/soundex1920tx248/soundex1920tx248.pdf
+  342,246,293 bytes. 2,259 pages.
+  Volume field: Texas M1589 Reel 248. P-120 F.--P-200 Marion.
+  Parent code checks: PDF 350 and 370 and 382 are still P140 (Pofahl on 382). P142 is on the frames by PDF 389. PDF 392 is P142 but the surname is Pavolik, not Peeples. PDF 618 is still P142 (Peoples, William E., 45, Texas, Montgomery, wife Mary E., 19, Texas). PDF 619 is P144. PDF 629 is P145 (Peipelman, not Peoples). PDF 635 is P145. PDF 645 and 648 are P146.
+  A sheet reader placed the code change on PDF 618. That card is still P142. The nil uses 618 as the last P142 page.
+  Contact sheets of PDF 420–649 were read by sheet readers. Parent reviewed contact sheets of the start, PDF 383–419, which the first sheet run did not include.
+
+Tennessee
+  IA soundex1920tn109
+  https://archive.org/download/soundex1920tn109/soundex1920tn109.pdf
+  131,828,802 bytes. 2,683 pages.
+  Volume field: Tennessee M1588 Reel 109. O-500 J.A.--P-160 Zachery T.
+  Parent code checks: PDF 2306 is P125. PDF 2311 is P140. P142 is on the frame at PDF 2312. PDF 2438 is still P142. PDF 2465 is P150.
+  Contact sheets of PDF 2320–2509 were read. Parent reviewed PDF 2312–2319, which those sheets did not include. A sheet reader said the code was P150 by PDF 2452. Parent confirmed P150 at 2465, and P142 still at 2438.
+
+Sheet readers
+  Missouri 72–137: bc-8ebb6a44-17ee-5812-affe-e1c3d086ebed
+  Missouri 138–203: bc-91acb5c2-a4e3-5280-84f8-b8c868e7253d
+  Missouri 204–263: bc-f5ffa3e4-7e53-5007-af27-dcac8845a9a3
+  Missouri 264–321: bc-9877778e-88a0-5339-975d-33b17277841f
+  Oklahoma 180–251: bc-5842f91c-7bc4-5c54-bacc-82997b5f1fe4
+  Oklahoma 252–314: bc-ca0254de-7b36-522d-9027-45dfccb6a8bc
+  Texas 420–497: bc-91be139d-43b8-5794-92a2-35c8cd293b90
+  Texas 498–575: bc-4ee4df6b-e02c-5ea0-9161-59753c0cd17c
+  Texas 576–649: bc-d40e16fe-49f2-5f47-a87e-ff32b91607cc
+  Tennessee 2320–2385: bc-77ae064a-76ce-5373-ad18-656bbadab061
+  Tennessee 2386–2451: bc-cffd212d-de64-55de-9d4b-8efb84aada03
+  Tennessee 2452–2509: bc-b925adea-b6cb-5812-b82b-bd2baefab0f3
+
+Parent corrections of the sheet drafts
+  Missouri PDF 148: a sheet pass read the wife as Dora A. The full frame reads Cora A., 47, Missouri. Either reading fails. Head is Fred B., born Illinois. The children on the card were born in Missouri.
+  Tennessee PDF 2357: a sheet pass allowed Dora B. for Henry D.'s wife. The full frame reads Nora B., 42, Tennessee.
+  Tennessee PDF 2436: a sheet pass read the wife's age as 34. The full frame reads 30. The given name is Dora L. and the birthplace is Kentucky. Age 30 fails.
+  Texas PDF 435: a sheet pass called an age-42 card Peebles, Dora. That card's surname is Petelagon, birthplace Mexico. The Peebles, Dora card on the same frame is 33, Iowa, a lodger.
+  Texas PDF 436: a sheet pass called the Cass County head Dora. The full frame's given name reads Ilene, wife Hannah, 22, Alabama. The Dora on that frame is a daughter, 23, Dallas.
+  Texas PDF 618: a sheet reader said P142 ends on this page. The card is P142, Peoples, William E., wife Mary E., 19.
+  Oklahoma PDF 216: a sheet pass read the continuation initial as K. The head card and the duplicate on the same frame read John H. PDF 217's John W., 58, is a different man.
+
+Nil
+  No readable P-142 card in these four windows is a J. H. Peeples of Ola with a wife Dora born Kentucky, about 48.
+  The 15 Jan 1917 book page was not opened. Do not print a third marriage.
+  Living root Amanda was not searched. living-reference2 is an empty stub. No health file was opened.
