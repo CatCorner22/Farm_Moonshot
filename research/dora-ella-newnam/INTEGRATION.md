@@ -1,0 +1,19 @@
+# Dora research branches
+
+The family reading from #39 remains the current edition. New sources use their original paths. Where parallel passes assign different meanings to the same evidence, backlog or pass number, consult the corresponding branch copy under `variants/`. Read relative links in these copies against the original repository layout. The earlier archive index describes its December 14 snapshot.
+
+## [Dora 1900–death reconstruction: year grid, 1917 split, 1920 Pearl house](https://github.com/CatCorner22/Farm_Moonshot/pull/34)
+
+PR #34 at `85f74421736ccb9596338a24db046d7b74f40060` adds 9 files, including any alternate editions.
+
+The reconstruction and year grid were already incorporated by #39. Its subsequent family reading remains in place.
+
+- [variants/pr-34/research/dora-ella-newnam/02-log.md](../../variants/pr-34/research/dora-ella-newnam/02-log.md)
+- [variants/pr-34/research/dora-ella-newnam/04-evidence.md](../../variants/pr-34/research/dora-ella-newnam/04-evidence.md)
+- [variants/pr-34/research/dora-ella-newnam/06-dossier.md](../../variants/pr-34/research/dora-ella-newnam/06-dossier.md)
+- [variants/pr-34/research/dora-ella-newnam/07-conflicts.md](../../variants/pr-34/research/dora-ella-newnam/07-conflicts.md)
+- [variants/pr-34/research/dora-ella-newnam/11-backlog.md](../../variants/pr-34/research/dora-ella-newnam/11-backlog.md)
+- [variants/pr-34/research/dora-ella-newnam/14-1900-death-reconstruction.md](../../variants/pr-34/research/dora-ella-newnam/14-1900-death-reconstruction.md)
+- [variants/pr-34/research/dora-ella-newnam/SOURCE-INDEX.md](../../variants/pr-34/research/dora-ella-newnam/SOURCE-INDEX.md)
+- [variants/pr-34/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-34/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
+- [variants/pr-34/research/dora-ella-newnam/sources/SOURCE-INVENTORY.tsv](../../variants/pr-34/research/dora-ella-newnam/sources/SOURCE-INVENTORY.tsv)
