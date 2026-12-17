@@ -111,3 +111,25 @@ PR #33 at `81169bba83d2dcc46fb71dacabcaed4b16695f7f` adds 5474 files, including 
 - [variants/pr-33/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-33/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
 - [variants/pr-33/research/dora-ella-newnam/book/index.html](../../variants/pr-33/research/dora-ella-newnam/book/index.html)
 - [variants/pr-33/research/dora-ella-newnam/sources/SOURCE-INVENTORY.tsv](../../variants/pr-33/research/dora-ella-newnam/sources/SOURCE-INVENTORY.tsv)
+
+## [Dora passes 62–86: usage-limit stop mid-T623-840, Word current](https://github.com/CatCorner22/Farm_Moonshot/pull/37)
+
+PR #37 at `ac9bc296d100c5ee896688912936a918be8da76f` adds 401 files, including any alternate editions.
+
+- [variants/pr-37/research/dora-ella-newnam/01-plan.md](../../variants/pr-37/research/dora-ella-newnam/01-plan.md)
+- [variants/pr-37/research/dora-ella-newnam/02-log.md](../../variants/pr-37/research/dora-ella-newnam/02-log.md)
+- [variants/pr-37/research/dora-ella-newnam/03-timeline.md](../../variants/pr-37/research/dora-ella-newnam/03-timeline.md)
+- [variants/pr-37/research/dora-ella-newnam/04-evidence.md](../../variants/pr-37/research/dora-ella-newnam/04-evidence.md)
+- [variants/pr-37/research/dora-ella-newnam/06-dossier.md](../../variants/pr-37/research/dora-ella-newnam/06-dossier.md)
+- [variants/pr-37/research/dora-ella-newnam/07-conflicts.md](../../variants/pr-37/research/dora-ella-newnam/07-conflicts.md)
+- [variants/pr-37/research/dora-ella-newnam/08-transcriptions.md](../../variants/pr-37/research/dora-ella-newnam/08-transcriptions.md)
+- [variants/pr-37/research/dora-ella-newnam/10-visuals.md](../../variants/pr-37/research/dora-ella-newnam/10-visuals.md)
+- [variants/pr-37/research/dora-ella-newnam/11-backlog.md](../../variants/pr-37/research/dora-ella-newnam/11-backlog.md)
+- [variants/pr-37/research/dora-ella-newnam/12-image-gallery.md](../../variants/pr-37/research/dora-ella-newnam/12-image-gallery.md)
+- [variants/pr-37/research/dora-ella-newnam/SOURCE-INDEX.md](../../variants/pr-37/research/dora-ella-newnam/SOURCE-INDEX.md)
+- [variants/pr-37/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx](../../variants/pr-37/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.docx)
+- [variants/pr-37/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md](../../variants/pr-37/research/dora-ella-newnam/book/Dora-Ella-Newnam-Stone-A-Life.md)
+- [variants/pr-37/research/dora-ella-newnam/book/index.html](../../variants/pr-37/research/dora-ella-newnam/book/index.html)
+- [variants/pr-37/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-latest.docx](../../variants/pr-37/research/dora-ella-newnam/sources/authored/Dora-Ella-Newnam-Stone-A-Life-latest.docx)
+- [variants/pr-37/research/dora-ella-newnam/sources/authored/PROVENANCE.md](../../variants/pr-37/research/dora-ella-newnam/sources/authored/PROVENANCE.md)
+- [variants/pr-37/scripts/build_dora_word.py](../../variants/pr-37/scripts/build_dora_word.py)
